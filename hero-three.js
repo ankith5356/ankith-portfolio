@@ -9,7 +9,7 @@ export function mountOrb(fallback) {
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 30);
   const sculpture = new THREE.Group();
-  sculpture.scale.setScalar(0.72);
+  sculpture.scale.setScalar(0.56);
 
   // The solid knot and contour lines use the same path, with different radii.
   const geometry = new THREE.TorusKnotGeometry(1, 0.27, 192, 24, 2, 3);
@@ -54,8 +54,8 @@ export function mountOrb(fallback) {
     const dt = lastTime === undefined ? 0 : Math.min((time - lastTime) / 1000, 0.05);
     lastTime = time;
     angle += dt * 0.42;
-    sculpture.rotation.x = THREE.MathUtils.damp(sculpture.rotation.x, 0.43 + pointer.y * 0.42, 4, dt);
-    sculpture.rotation.y = THREE.MathUtils.damp(sculpture.rotation.y, angle + pointer.x * 0.55, 4, dt);
+    sculpture.rotation.x = THREE.MathUtils.damp(sculpture.rotation.x, 0.43 + pointer.y * 0.18, 4, dt);
+    sculpture.rotation.y = THREE.MathUtils.damp(sculpture.rotation.y, angle + pointer.x * 0.22, 4, dt);
     sculpture.rotation.z = Math.sin(angle * 0.85) * 0.28;
     draw();
     frame = requestAnimationFrame(animate);
