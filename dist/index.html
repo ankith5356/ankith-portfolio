@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ankith Y S builds responsive business websites and React applications from Bengaluru. Explore his frontend and Java projects.">
+  <meta name="theme-color" content="#0b0b0b">
+  <title>Ankith Y S — Creative Web Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/gsap.min.js"></script>
+  <script defer src="vendor/ScrollTrigger.min.js"></script>
+  <script defer src="portfolio.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="shell navigation">
+      <a class="wordmark" href="#top" aria-label="Ankith Y S, home">ANKITH<span>.</span></a>
+      <nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="nav-contact">Contact</a></nav>
+    </div>
+    <div class="progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="main">
+    <section id="top" class="shell hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow intro"><span class="square"></span> Freelance web developer · Bengaluru</p>
+        <h1 id="hero-title"><span class="mask"><span class="intro-line">Websites</span></span><span class="mask"><span class="intro-line">with <em class="kinetic-word">motion.</em></span></span></h1>
+        <p class="hero-text intro">I’m Ankith Y S. I build expressive websites for small businesses and responsive web apps with React and Java.</p>
+        <div class="actions intro"><a class="button dark" href="#work">Explore my work</a><a class="button outline" href="#contact">Let’s talk</a></div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="art-grid"></div><div class="art-orbit"><i></i><i></i></div>
+        <span class="art-star">✳</span>
+        <div class="scene"><canvas id="orb"></canvas></div>
+        <div class="art-foot"><span>Interactive 3D</span><span>Three.js + GSAP</span></div>
+      </div>
+    </section>
+
+    <section class="shell work" id="work" aria-labelledby="work-title">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="square"></span> Portfolio</p>
+        <h2 id="work-title">Selected work<span>.</span></h2>
+      </div>
+      <div class="project-grid">
+        <article class="project reveal">
+          <div class="project-art people-art" aria-hidden="true">
+            <span class="art-ring"></span>
+            <div class="mock">
+              <div class="chrome"><i></i><i></i><i></i><span>Employee dashboard</span></div>
+              <div class="mock-body">
+                <div class="mock-head"><strong>Employees</strong><small>+ Add employee</small></div>
+                <div class="mock-filter">Search employees</div>
+                <div class="mock-row"><i>AM</i><div><b>Asha M.</b><small>Design</small></div><span>Active</span></div>
+                <div class="mock-row"><i>RK</i><div><b>Ravi K.</b><small>Engineering</small></div><span>Active</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="project-tech">React · Tailwind CSS</p>
+            <h3>Employee Management System</h3>
+            <p>Responsive dashboard for adding, editing, and finding employee records.</p>
+            <details><summary>Project details</summary><p>React Hooks manage form input and filters. The interface validates fields before saving and adapts to smaller screens. The preview uses illustrative records.</p></details>
+          </div>
+        </article>
+        <article class="project reveal">
+          <div class="project-art tracker-art" aria-hidden="true">
+            <span class="art-ring"></span>
+            <div class="mock">
+              <div class="chrome"><i></i><i></i><i></i><span>Application dashboard</span></div>
+              <div class="mock-body">
+                <div class="mock-head"><strong>Job applications</strong><small>+ Add role</small></div>
+                <div class="mock-stats"><div><small>Tracked</small><b>8</b></div><div><small>Interviews</small><b>2</b></div></div>
+                <div class="mock-row"><i>F</i><div><b>Frontend Developer</b><small>Sample application</small></div><span>Interview</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-copy">
+            <p class="project-tech">React · Spring Boot · MySQL</p>
+            <h3>Job Application Tracker</h3>
+            <p>Track application statuses, interviews, and follow-ups in one dashboard.</p>
+            <details><summary>Project details</summary><p>React sends updates to a Spring Boot REST API. MySQL keeps records available after a refresh, and the dashboard filters them by status. The preview uses illustrative records.</p></details>
+<details class="inline-demo"><summary>Try the tracker</summary><div class="demo-board">
+        <header><div><small>Sample application</small><h3>Frontend Developer</h3><p>Studio North</p></div><span id="demo-badge">Applied</span></header>
+        <ol class="demo-track" aria-label="Application progress"><li aria-current="step">Applied</li><li>Interview</li><li>Offer</li></ol>
+        <div class="demo-controls"><p aria-live="polite" id="demo-status">Application submitted.</p><button class="button dark" type="button" id="demo-next">Move to interview</button></div>
+      </div></details>
+          </div>
+        </article>
+      </div>
+    </section>
+
+
+
+    <section class="about-band" id="about" aria-labelledby="about-title">
+      <div class="shell about-layout">
+        <div class="about-heading reveal">
+          <p class="eyebrow"><span class="square"></span> What I build</p>
+          <h2 id="about-title">Frontend to<br> backend<span>.</span></h2>
+          <p>I’m an Information Science and Engineering graduate. I build the screens people use and the Java services that handle their data.</p>
+        </div>
+        <div class="services">
+          <article class="service reveal"><i class="service-glyph" aria-hidden="true"></i><h3>Business websites</h3><p>Mobile-friendly pages with clear service information and a direct way for customers to get in touch.</p><span>HTML · CSS · GSAP</span><a href="#contact" class="brief-link" data-service="Business website">Discuss this service</a></article>
+          <article class="service reveal"><i class="service-glyph" aria-hidden="true"></i><h3>React interfaces</h3><p>Dashboards, forms, and focused features for new or existing React apps.</p><span>React · Tailwind CSS</span><a href="#contact" class="brief-link" data-service="React interface">Discuss this service</a></article>
+          <article class="service reveal"><i class="service-glyph" aria-hidden="true"></i><h3>Java APIs</h3><p>REST endpoints and relational data for forms, records, and small web applications.</p><span>Java · Spring Boot · MySQL</span><a href="#contact" class="brief-link" data-service="Java API">Discuss this service</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-content reveal"><div class="signal" aria-hidden="true"><i></i><i></i><i></i><b>@</b></div>
+        <p class="eyebrow"><span class="square"></span> Contact</p>
+        <h2 id="contact-title">Let&#39;s build<br> something.</h2>
+        <p>Tell me what you want to build, who it’s for, and when you need it.</p>
+        <fieldset class="brief"><legend>What do you need?</legend>
+          <label><input type="checkbox" value="Business website"> Business website</label>
+          <label><input type="checkbox" value="React interface"> React interface</label>
+          <label><input type="checkbox" value="Java API"> Java API</label>
+        </fieldset>
+        <label class="brief-note">Project idea<textarea id="brief-note" rows="2" maxlength="800" placeholder="Who is it for, and what should it do?"></textarea></label>
+        <div class="actions"><a class="button dark" href="mailto:ankith.807348@gmail.com?subject=Website%20project%20enquiry">Start a conversation</a><a class="button outline" href="https://github.com/ankith5356" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="shell footer"><span>Ankith Y S · Bengaluru</span><button id="motion" type="button" aria-pressed="false" hidden>Pause motion</button><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
