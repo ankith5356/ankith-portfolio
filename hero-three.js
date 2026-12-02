@@ -9,6 +9,7 @@ export function mountOrb(fallback) {
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(36, 1, 0.1, 30);
   const sculpture = new THREE.Group();
+  sculpture.scale.setScalar(0.72);
 
   // The solid knot and contour lines use the same path, with different radii.
   const geometry = new THREE.TorusKnotGeometry(1, 0.27, 192, 24, 2, 3);
